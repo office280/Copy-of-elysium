@@ -1,0 +1,14 @@
+one-excellence-live/
+│
+├── server/
+│   ├── index.js
+│   ├── package.json
+│
+├── guide-app/
+│   └── index.html
+│
+├── tourist-app/
+│   └── index.html
+│
+├── render.yaml
+├── .env.example
